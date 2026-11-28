@@ -99,7 +99,9 @@ eval "$(starship init zsh)"
 [ -s "/home/imagineee/.bun/_bun" ] && source "/home/imagineee/.bun/_bun"
 
 # Taskfile completion
-eval "$(go-task --completion zsh)"
+if (( $+commands[go-task] )); then
+  eval "$(go-task --completion zsh)"
+fi
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
@@ -118,4 +120,6 @@ export PATH="/home/imagineee/.gdvm/bin/current_godot:/home/imagineee/.gdvm/bin:$
 tailscale completion zsh > "${fpath[1]}/_tailscale"
 
 # Tirith
-eval "$(tirith init --shell zsh)"
+if (( $+commands[tirith] )); then
+  eval "$(tirith init --shell zsh)"
+fi
