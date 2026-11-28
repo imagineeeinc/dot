@@ -101,9 +101,6 @@ eval "$(starship init zsh)"
 # Taskfile completion
 eval "$(go-task --completion zsh)"
 
-# apx completions
-eval "$(apx completion zsh)"
-
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
