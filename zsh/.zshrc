@@ -119,3 +119,6 @@ export PATH="/home/imagineee/.gdvm/bin/current_godot:/home/imagineee/.gdvm/bin:$
 
 # Tailscale
 tailscale completion zsh > "${fpath[1]}/_tailscale"
+
+# Tirith
+eval "$(tirith init --shell zsh)"
